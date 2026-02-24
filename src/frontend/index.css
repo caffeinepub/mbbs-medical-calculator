@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --radius: 0.5rem;
+    
+    /* Medical teal primary - professional, trustworthy */
+    --primary: 0.55 0.12 200;
+    --primary-foreground: 0.98 0.01 200;
+    
+    /* Warm backgrounds for readability */
+    --background: 0.98 0.01 80;
+    --foreground: 0.20 0.02 240;
+    
+    /* Card with subtle warmth */
+    --card: 1 0 0;
+    --card-foreground: 0.20 0.02 240;
+    
+    --popover: 1 0 0;
+    --popover-foreground: 0.20 0.02 240;
+    
+    /* Muted sections - light gray-blue */
+    --muted: 0.95 0.01 220;
+    --muted-foreground: 0.48 0.02 220;
+    
+    /* Secondary - soft gray for less emphasis */
+    --secondary: 0.92 0.01 220;
+    --secondary-foreground: 0.25 0.02 220;
+    
+    /* Accent - sage green for safe/normal ranges */
+    --accent: 0.65 0.10 145;
+    --accent-foreground: 0.98 0.01 145;
+    
+    /* Warning - warm amber */
+    --warning: 0.75 0.15 65;
+    --warning-foreground: 0.20 0.02 65;
+    
+    /* Destructive - clinical red for contraindications */
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.01 25;
+    
+    /* Success - deeper green */
+    --success: 0.58 0.14 152;
+    --success-foreground: 0.98 0.01 152;
+    
+    --border: 0.88 0.01 220;
+    --input: 0.88 0.01 220;
+    --ring: 0.55 0.12 200;
+    
+    /* Category colors for drug classifications */
+    --category-antibiotic: 0.60 0.18 280;
+    --category-analgesic: 0.65 0.14 340;
+    --category-cardiovascular: 0.58 0.20 15;
+    --category-respiratory: 0.62 0.16 190;
+    --category-gi: 0.68 0.12 110;
+    --category-cns: 0.52 0.18 265;
+    --category-endocrine: 0.64 0.15 45;
+    --category-emergency: 0.55 0.22 25;
+    --category-pediatric: 0.70 0.14 320;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --primary: 0.65 0.14 200;
+    --primary-foreground: 0.12 0.02 200;
+    
+    --background: 0.14 0.02 240;
+    --foreground: 0.95 0.01 220;
+    
+    --card: 0.18 0.02 240;
+    --card-foreground: 0.95 0.01 220;
+    
+    --popover: 0.16 0.02 240;
+    --popover-foreground: 0.95 0.01 220;
+    
+    --muted: 0.22 0.02 220;
+    --muted-foreground: 0.62 0.02 220;
+    
+    --secondary: 0.25 0.02 220;
+    --secondary-foreground: 0.85 0.01 220;
+    
+    --accent: 0.58 0.12 145;
+    --accent-foreground: 0.12 0.02 145;
+    
+    --warning: 0.68 0.16 65;
+    --warning-foreground: 0.12 0.02 65;
+    
+    --destructive: 0.60 0.20 25;
+    --destructive-foreground: 0.95 0.01 25;
+    
+    --success: 0.62 0.14 152;
+    --success-foreground: 0.12 0.02 152;
+    
+    --border: 0.28 0.02 220;
+    --input: 0.28 0.02 220;
+    --ring: 0.65 0.14 200;
+    
+    /* Category colors adjusted for dark mode */
+    --category-antibiotic: 0.65 0.16 280;
+    --category-analgesic: 0.70 0.12 340;
+    --category-cardiovascular: 0.64 0.18 15;
+    --category-respiratory: 0.68 0.14 190;
+    --category-gi: 0.72 0.10 110;
+    --category-cns: 0.60 0.16 265;
+    --category-endocrine: 0.70 0.13 45;
+    --category-emergency: 0.62 0.20 25;
+    --category-pediatric: 0.74 0.12 320;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Medical-grade typography */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  
+  /* Monospace for precise medical values */
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+}
